@@ -13,6 +13,10 @@
   <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1E1033" />
 </a>
 &nbsp;
+<a href="https://itsmesethu.github.io/Sethuraman_resume.pdf" target="_blank">
+  <img src="https://img.shields.io/badge/Resume-View%20CV-A78BFA?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=1E1033" />
+</a>
+&nbsp;
 <a href="https://www.linkedin.com/in/sethuraman-m/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1E1033" />
 </a>
@@ -131,6 +135,12 @@ Have an interesting idea or opportunity? Let's connect.
 
 <a href="https://itsmesethu.github.io/">
   <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-Visit%20Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1E1033" />
+</a>
+
+<br/><br/>
+
+<a href="https://itsmesethu.github.io/Sethuraman_resume.pdf" target="_blank">
+  <img src="https://img.shields.io/badge/DOWNLOAD%20MY%20RESUME-View%20PDF-A78BFA?style=for-the-badge&logo=adobeacrobatreader&logoColor=white&labelColor=1E1033" />
 </a>
 
 <br/><br/>
