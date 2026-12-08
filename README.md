@@ -9,6 +9,12 @@
 
 <br/>
 
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=itsmesethu&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge" alt="Profile Views" />
+
+<br/><br/>
+
 <a href="https://itsmesethu.github.io/" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1E1033" />
 </a>
