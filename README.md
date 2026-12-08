@@ -29,17 +29,6 @@
   <img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,sass,nodejs,python,git,azure,vscode" />
 </p>
 
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=itsmesethu&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsmesethu&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=itsmesethu&theme=tokyonight&hide_border=true" />
-</p>
-
 ---
 
 <p align="center">
