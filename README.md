@@ -12,6 +12,8 @@
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=itsmesethu&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=itsmesethu&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge" alt="Profile Views" />
+  
 
 <br/><br/>
 
